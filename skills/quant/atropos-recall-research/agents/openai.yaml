@@ -1,0 +1,4 @@
+interface:
+  display_name: "Atropos Recall Research"
+  short_description: "Design and evaluate Atropos recall strategies."
+  default_prompt: "Use $atropos-recall-research for an Atropos recall study."

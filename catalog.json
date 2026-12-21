@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "project": {
+    "name": "AweKit",
+    "purpose": "A curated, validated collection of reusable Codex skills and workflow guidance."
+  },
+  "skills": [
+    {
+      "name": "code-review",
+      "domain": "engineering",
+      "version": "1.0.0",
+      "lifecycle": "active",
+      "path": "skills/engineering/code-review"
+    },
+    {
+      "name": "github-repo-workflow",
+      "domain": "platform",
+      "version": "1.1.0",
+      "lifecycle": "active",
+      "path": "skills/platform/github-repo-workflow"
+    },
+    {
+      "name": "atropos-recall-research",
+      "domain": "quant",
+      "version": "1.0.0",
+      "lifecycle": "pilot",
+      "path": "skills/quant/atropos-recall-research"
+    }
+  ]
+}

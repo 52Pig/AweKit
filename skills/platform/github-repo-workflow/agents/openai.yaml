@@ -1,0 +1,4 @@
+interface:
+  display_name: "GitHub Repository Workflow"
+  short_description: "Create, connect, push, and document GitHub repositories."
+  default_prompt: "Use $github-repo-workflow to connect a local project with GitHub."
