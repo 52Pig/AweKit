@@ -22,7 +22,7 @@
     {
       "name": "atropos-recall-research",
       "domain": "quant",
-      "version": "1.0.0",
+      "version": "1.2.0",
       "lifecycle": "pilot",
       "path": "skills/quant/atropos-recall-research"
     }
