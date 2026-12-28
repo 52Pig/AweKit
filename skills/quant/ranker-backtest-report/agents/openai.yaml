@@ -1,0 +1,4 @@
+interface:
+  display_name: "Atropos 排序模型回测报告"
+  short_description: "评审固定股票池内的排序命中、账户收益、风险和成交成本"
+  default_prompt: "用 $ranker-backtest-report 对比同池 Top N 排序结果与账户表现。"
