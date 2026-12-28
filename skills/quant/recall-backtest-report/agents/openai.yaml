@@ -1,0 +1,4 @@
+interface:
+  display_name: "Atropos 召回策略回测报告"
+  short_description: "核对单路与多路召回的候选覆盖、精度和随机扩容增量表现"
+  default_prompt: "用 $recall-backtest-report 检查新增通路的召回增量。"

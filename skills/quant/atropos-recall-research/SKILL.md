@@ -2,7 +2,7 @@
 name: atropos-recall-research
 description: Design, audit, implement, and evaluate recall strategies in the Atropos repository.
 metadata:
-  version: 1.3.0
+  version: 1.3.1
 ---
 
 # Atropos Recall Research
@@ -44,7 +44,7 @@ In the Atropos repository, follow:
 
 - docs/RECALL_PIPELINE.md for pipeline entry points and artifacts.
 - docs/RECALL_EVALUATION.md for labels, B=500, random expansion, confidence intervals, and reporting rules.
-- docs/recall/STRATEGY_DEMAND_POOL.md for registered hypotheses and research order.
+- docs/recall/README.md and the linked phase-specific demand document for registered hypotheses and research order.
 - docs/recall/REPORT_SCHEMA.md for report fields and data contracts.
 
 If the current repository standard differs from this summary, follow the current repository standard and update this skill only when the user requests a skill change.
