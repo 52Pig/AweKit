@@ -1,0 +1,4 @@
+interface:
+  display_name: "Atropos 排序模型研究"
+  short_description: "审计股票排序模型的数据时点、未来函数、过拟合及前向验证"
+  default_prompt: "用 $atropos-ranker-research 检查排序模型的未来函数和过拟合风险。"
