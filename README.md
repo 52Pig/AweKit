@@ -12,8 +12,8 @@ The name combines the curated-resource convention used by Awesome lists with a p
 | Platform | github-repo-workflow | Active | Connect, push, and create fully described GitHub pull requests. |
 | Quant | atropos-recall-research | Pilot | Follow Atropos recall research design, audit, implementation, and evaluation stages. |
 | Quant | recall-backtest-report | Pilot | Audit Stage 1 candidate coverage and incremental quality. |
-| Quant | atropos-ranker-research | Pilot | Audit decision-time information, chronological training and overfitting for Stage 2. |
-| Quant | ranker-backtest-report | Pilot | Evaluate Stage 2 Top N rankings, execution and account risk on identical pools. |
+| Quant | atropos-ranker-research | Pilot | Audit Stage 2 data handoff, decision-time information, market pretraining, pool fine-tuning and overfitting. |
+| Quant | ranker-backtest-report | Pilot | Check local Stage 2 reports, matched training controls, Top N rankings, execution and account risk on identical pools. |
 
 catalog.json is the machine-readable registry. Each skill has a SKILL.md entrypoint and may include UI metadata or focused supporting material.
 
