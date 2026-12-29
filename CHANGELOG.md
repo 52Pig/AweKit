@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Add recall-fusion-backtest-report 1.0.0 for multi-route fusion changes and reports. Require frozen pools, matched budgets, target retention and paired net-hit checks. Historical summaries alone cannot establish daily stability.
+
 - Align atropos-ranker-research 1.6.0 and ranker-backtest-report 1.3.0 with market pretraining and matched-pool fine-tuning. Missing controls leave the comparison partial. No training or account replay is implied.
 
 - Pin daily market inference and disk retention checks in atropos-ranker-research 1.5.0.

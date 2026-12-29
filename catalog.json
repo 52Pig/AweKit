@@ -46,6 +46,13 @@
       "version": "1.0.0",
       "lifecycle": "pilot",
       "path": "skills/quant/recall-backtest-report"
+    },
+    {
+      "name": "recall-fusion-backtest-report",
+      "domain": "quant",
+      "version": "1.0.0",
+      "lifecycle": "pilot",
+      "path": "skills/quant/recall-fusion-backtest-report"
     }
   ]
 }
