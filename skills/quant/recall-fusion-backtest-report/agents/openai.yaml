@@ -1,0 +1,6 @@
+interface:
+  display_name: "多路召回融合回测报告"
+  short_description: "评估融合截断、目标保留率、等预算增益、容量曲线及下游排序影响"
+  default_prompt: "使用 $recall-fusion-backtest-report 生成多路召回融合回测报告，对比完整并集与同预算轮询。"
+policy:
+  allow_implicit_invocation: true
